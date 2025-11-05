@@ -1,0 +1,57 @@
+/**
+ * Amazon Button Styling
+ */
+
+.amazon-button-wrapper {
+    margin: 15px 0;
+}
+
+.btn-amazon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 24px;
+    background-color: #FF9900;
+    color: #232F3E;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.btn-amazon:hover {
+    background-color: #FFB84D;
+    color: #232F3E;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.btn-amazon:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.amazon-logo {
+    height: 24px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+.amazon-text {
+    white-space: nowrap;
+    font-family: Arial, sans-serif;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .btn-amazon {
+        width: 100%;
+        padding: 14px 20px;
+    }
+}
